@@ -36,6 +36,14 @@ const links = [
     </a>
 
     <nav class="hidden md:flex items-center gap-8">
+      {links.map((link) => (
+        <a
+          href={link.href}
+          class="text-sm text-fg-muted hover:text-fg transition-colors"
+        >
+          {link.label}
+        </a>
+      ))}
       <div class="nav-dd relative" data-nav-dd>
         <button
           type="button"
@@ -64,14 +72,6 @@ const links = [
           </ul>
         </div>
       </div>
-      {links.map((link) => (
-        <a
-          href={link.href}
-          class="text-sm text-fg-muted hover:text-fg transition-colors"
-        >
-          {link.label}
-        </a>
-      ))}
     </nav>
 
     <div class="flex items-center gap-4">
@@ -104,6 +104,11 @@ const links = [
   </div>
 
   <nav id="mobile-menu" class="hidden md:hidden border-t border-line/60 bg-ink-950 px-6 py-4 flex flex-col gap-4">
+    {links.map((link) => (
+      <a href={link.href} class="text-sm text-fg-muted hover:text-fg transition-colors">
+        {link.label}
+      </a>
+    ))}
     <div>
       <p class="font-mono text-[11px] tracking-[0.2em] uppercase text-fg-subtle">{t('nav.servizi')}</p>
       <div class="mt-3 flex flex-col gap-3 border-l border-line pl-4">
@@ -114,11 +119,6 @@ const links = [
         ))}
       </div>
     </div>
-    {links.map((link) => (
-      <a href={link.href} class="text-sm text-fg-muted hover:text-fg transition-colors">
-        {link.label}
-      </a>
-    ))}
     <a href={anchor('contatti')} class="text-sm text-accent-400">{t('nav.cta')}</a>
   </nav>
 </header>
