@@ -11,6 +11,7 @@ export const ui = {
     'meta.description':
       'Web agency a Forlì: siti web veloci, landing page e automazioni su misura (WhatsApp, CRM, n8n) per aziende, studi e negozi in Romagna e in tutta Italia.',
 
+    'nav.servizi': 'Servizi',
     'nav.lavori': 'Lavori',
     'nav.sistema': 'Il sistema',
     'nav.pacchetti': 'Pacchetti',
@@ -219,6 +220,7 @@ export const ui = {
     'meta.description':
       'Web studio based in Forlì, Italy: fast websites, landing pages and custom automation (WhatsApp, CRM, n8n) for businesses, studios and shops across Italy.',
 
+    'nav.servizi': 'Services',
     'nav.lavori': 'Work',
     'nav.sistema': 'The system',
     'nav.pacchetti': 'Packages',
